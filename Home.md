@@ -35,7 +35,6 @@ Welcome to the DATX02-20-04 wiki!
     - Generative adversarial network
     - Variational Auto encoders
     - Transformers
-    - Variational auto encoders
 - Implementation
 - Result
 - Discussion
